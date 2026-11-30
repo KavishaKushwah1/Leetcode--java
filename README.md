@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0142-linked-list-cycle-ii) |
+| [0424-longest-repeating-character-replacement](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0424-longest-repeating-character-replacement) |
 | [0771-jewels-and-stones](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0904-fruit-into-baskets) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0345-reverse-vowels-of-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0424-longest-repeating-character-replacement) |
 | [0657-robot-return-to-origin](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0657-robot-return-to-origin) |
 | [0680-valid-palindrome-ii](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0709-to-lower-case) |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0209-minimum-size-subarray-sum) |
+| [0424-longest-repeating-character-replacement](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/0904-fruit-into-baskets) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/KavishaKushwah1/Leetcode--java/tree/master/3090-maximum-length-substring-with-two-occurrences) |
